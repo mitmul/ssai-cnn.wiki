@@ -1,5 +1,3 @@
-# MnihCNN-cis
-
 - cis_1.0
 - MA of MA
 - PR-curve thresholds: 1024
