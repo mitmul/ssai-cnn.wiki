@@ -1,5 +1,3 @@
-# MnihCNN
-
 - multi_1.0
 - integrated_400
 - MA of MA
