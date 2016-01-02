@@ -29,3 +29,13 @@
 | Background | 0.98751846 | 0.98756775|
 | Building | 0.94875664 | 0.94884384 |
 | Road | 0.90851883 | 0.90825978 |
+
+- cis_0.1
+- MA of MA
+- PR-curve thresholds: 1024
+
+| Channel | Precision | Recall |
+|:-:|:-:|:-:|
+| Background | 0.98310369 | 0.98310361|
+| Building | 0.92781867 | 0.92788572 |
+| Road | 0.89133865 | 0.89090338 |
